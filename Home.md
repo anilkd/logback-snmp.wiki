@@ -4,7 +4,7 @@ Logback SNMP appender sends events to OpenNMS when error is logged using logback
 
 Logback Sample configuration
 
-
+```xml
       <configuration>
         
             <!--<property resource="Version.properties"/>-->
@@ -38,3 +38,4 @@ Logback Sample configuration
             </root>
         
         </configuration>
+```
