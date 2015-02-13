@@ -5,7 +5,7 @@ Logback SNMP appender sends events to OpenNMS when error is logged using logback
 Logback Sample configuration
 
 
-<configuration>
+      <configuration>
         
             <!--<property resource="Version.properties"/>-->
             <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
