@@ -26,3 +26,4 @@ Logback Sample configuration
     <root level="info">
         <appender-ref ref="SNMP"/>
     </root>
+
