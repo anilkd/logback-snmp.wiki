@@ -4,7 +4,17 @@ Logback SNMP appender sends events to OpenNMS when error is logged using logback
 
 Logback Sample configuration
 
- <appender name="SNMP" class="com.sathwik.logback.appender.SNMPTrapAppender">
+ <?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+
+    <!--<property resource="Version.properties"/>-->
+    <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <appender name="SNMP" class="com.sathwik.logback.appender.SNMPTrapAppender">
         <!--properties-->
         <community>public</community>
         <enterpriseId>1.3.6.1.4.1.16625.1.12.5</enterpriseId>
@@ -27,3 +37,4 @@ Logback Sample configuration
         <appender-ref ref="SNMP"/>
     </root>
 
+</configuration>
